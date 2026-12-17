@@ -248,6 +248,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+
+  
 program:
 <img width="432" height="672" alt="image" src="https://github.com/user-attachments/assets/1a386a44-d520-4d34-8603-585615776c45" />
 Output:
