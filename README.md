@@ -56,7 +56,11 @@
 ### Step 11:
   Stop
 # Program:
+<img width="562" height="771" alt="Screenshot 2026-12-17 184329" src="https://github.com/user-attachments/assets/61186044-8ea4-4cc3-ae2c-d7e51e0a457a" />
+
 # Output:
+<img width="275" height="280" alt="image" src="https://github.com/user-attachments/assets/cb042249-5736-4cc6-95e1-fd0b112cb245" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +92,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+<img width="851" height="496" alt="image" src="https://github.com/user-attachments/assets/62b0140a-6320-4df4-979d-38f77d5a00c9" />
+
 # Output:
+<img width="460" height="400" alt="image" src="https://github.com/user-attachments/assets/d1c79fcf-613f-473f-b508-4148cebaee5d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +139,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+<img width="600" height="626" alt="image" src="https://github.com/user-attachments/assets/aab13fe3-0f3b-45f0-980d-f869ac40e5a5" />
+
 # Output:
+<img width="502" height="217" alt="image" src="https://github.com/user-attachments/assets/9555456e-9518-4a12-8290-7e6344df6547" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +191,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="535" height="545" alt="image" src="https://github.com/user-attachments/assets/8bc49211-fa47-487a-8ed6-690e4fbf63ad" />
 # Output:
+
+<img width="160" height="278" alt="Screenshot 2026-12-17 185502" src="https://github.com/user-attachments/assets/9ae5e3a7-59ba-45cc-bcad-ab1b56c7a38d" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -187,7 +203,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 # Ex.No:10
-  Generate the C code to display the pattern below.  
+  
+ Generate the C code to display the pattern below.  
   
  0
  
@@ -202,7 +219,6 @@ Thus, the program was implemented and executed successfully, and the required ou
  3  4  5  6  7  0  7  6  5  4  3
  
  2  3  4  5  6  7  0  7  6  5  4  3  2
- 
  1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
 
 # Aim: 
@@ -232,6 +248,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+program:
+<img width="432" height="672" alt="image" src="https://github.com/user-attachments/assets/1a386a44-d520-4d34-8603-585615776c45" />
+Output:
+<img width="356" height="335" alt="image" src="https://github.com/user-attachments/assets/d0ccb22b-4707-4676-8ab0-04fec8046fad" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
